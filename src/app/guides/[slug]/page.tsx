@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { WhatsAppButton } from "@/components/cta";
 import { FaqList } from "@/components/faq-list";
+import { FloorMedia } from "@/components/floor-media";
 import { MediaFrame } from "@/components/media-frame";
 import { RichText } from "@/components/rich-text";
 import { getGuide, guides } from "@/lib/guides";
@@ -63,6 +64,7 @@ export default async function GuidePage({ params }: Props) {
           sizes="100vw"
         />
       </div>
+      {item.floor ? <FloorMedia shots={item.floor} /> : null}
 
       <div className="mx-auto max-w-7xl px-5 py-12 md:px-8 md:py-20">
         <div className="max-w-3xl space-y-12 md:space-y-16">

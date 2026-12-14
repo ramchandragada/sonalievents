@@ -1,4 +1,4 @@
-import { copyFileSync, mkdirSync, readdirSync, statSync, writeFileSync } from "node:fs";
+import { copyFileSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { extname, join } from "node:path";
 
 const IMAGE_EXT = new Set([".jpg", ".jpeg", ".png", ".webp", ".gif", ".avif"]);
@@ -18,6 +18,16 @@ function slugify(name) {
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
   return `${slug || "file"}${ext}`;
+}
+
+const manifestPath = join(cwd, "src", "lib", "work-manifest.json");
+const stored = new Map();
+try {
+  for (const item of JSON.parse(readFileSync(manifestPath, "utf8"))) {
+    if (item?.src) stored.set(item.src, item);
+  }
+} catch {
+  // First sync has no manifest yet.
 }
 
 const seen = new Map();
@@ -44,24 +54,42 @@ for (const entry of readdirSync(cwd, { withFileTypes: true })) {
     const to = join(dest, slug);
     copyFileSync(from, to);
     const kind = IMAGE_EXT.has(ext) ? "photo" : "video";
-    const mtime = statSync(from).mtimeMs;
+    const src = `/photos-and-videos/${slug}`;
+    const prior = stored.get(src);
+    const mtime = typeof prior?.mtime === "number" ? prior.mtime : statSync(from).mtimeMs;
     const current = seen.get(slug);
     if (!current || mtime > current.mtime) {
-      seen.set(slug, {
-        src: `/photos-and-videos/${slug}`,
+      const record = {
+        src,
         kind,
         label: kind === "photo" ? "Photograph" : "Film",
         mtime,
-      });
+      };
+      if (kind === "video") {
+        record.poster = prior?.poster ?? `/posters/${slug.replace(/\.[^.]+$/, "")}.jpg`;
+      }
+      seen.set(slug, record);
     }
   }
 }
 
 const items = [...seen.values()].sort((a, b) => b.mtime - a.mtime);
-writeFileSync(
-  join(cwd, "src", "lib", "work-manifest.json"),
-  `${JSON.stringify(items, null, 2)}\n`,
-);
+const previousItems = [...stored.values()];
+const unchanged =
+  previousItems.length === items.length &&
+  items.every((item, index) => {
+    const before = previousItems[index];
+    return (
+      before &&
+      before.src === item.src &&
+      before.kind === item.kind &&
+      Math.abs((before.mtime ?? 0) - item.mtime) < 1 &&
+      (before.poster ?? undefined) === item.poster
+    );
+  });
+if (!unchanged) {
+  writeFileSync(manifestPath, `${JSON.stringify(items, null, 2)}\n`);
+}
 
 console.log(
   `Synced ${items.filter((item) => item.kind === "photo").length} photos and ${items.filter((item) => item.kind === "video").length} films → public/photos-and-videos`,

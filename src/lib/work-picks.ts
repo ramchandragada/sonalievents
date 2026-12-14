@@ -51,6 +51,24 @@ export const work = {
     "/photos-and-videos/housewarming-gruha-pravesh-flower-rangoli.mp4",
   annaprashan: "/photos-and-videos/annaprashan-first-meal-floral-setup.jpg",
   annaprashanFilm: "/photos-and-videos/annaprashan-first-meal-floral-setup.mp4",
+  princessArch: "/photos-and-videos/birthday-princess-pastel-balloon-arch.jpg",
+  namkaranStageFilm:
+    "/photos-and-videos/naming-ceremony-namkaran-krishna-cradle-stage.mp4",
+  vitthalRangoliFilm:
+    "/photos-and-videos/housewarming-gruha-pravesh-vitthal-flower-rangoli.mp4",
+  petalBalloonsFilm: "/photos-and-videos/home-flower-petal-rangoli-balloons.mp4",
+  redStage:
+    "/photos-and-videos/traditional-red-stage-jasmine-garlands-brass-lamps.jpg",
+  redStageFilm:
+    "/photos-and-videos/traditional-red-stage-jasmine-garlands-brass-lamps.mp4",
+  anniversaryFilm:
+    "/photos-and-videos/anniversary-25th-red-gold-balloon-ring.mp4",
+  haldiBackdrop: "/photos-and-videos/haldi-ceremony-yellow-marigold-backdrop.jpg",
+  haldiFilm: "/photos-and-videos/haldi-ceremony-yellow-marigold-backdrop.mp4",
+  welcomeBoyFilm:
+    "/photos-and-videos/welcome-baby-boy-blue-balloons-flower-rangoli.mp4",
+  welcomeGirlFilm:
+    "/photos-and-videos/welcome-baby-girl-flower-rangoli-home.mp4",
 } as const;
 
 /** Captions taken from what is on screen. Gallery alts use these when a still has no featured label. */
@@ -71,6 +89,28 @@ export const mediaCaptions: Record<string, string> = {
     "Annaprashan (first meal) floral setup with Krishna backdrop",
   [work.annaprashanFilm]:
     "Annaprashan (first meal) floral setup with Krishna backdrop",
+  [work.princessArch]:
+    "Princess theme pastel balloon arch with neon Happy Birthday sign",
+  [work.namkaranStageFilm]:
+    "Namkaran (naming ceremony) stage with baby Krishna cut-outs, decorated cradle and fresh flowers",
+  [work.vitthalRangoliFilm]:
+    "Gruha pravesh decoration with marigold toran corridor and Vitthal-Rukmini flower rangoli",
+  [work.petalBalloonsFilm]:
+    "Flower petal rangoli path with pink and white balloon pillars at home",
+  [work.redStage]:
+    "Traditional red stage with jasmine garlands, brass lamps and fresh flowers",
+  [work.redStageFilm]:
+    "Traditional red stage with jasmine garlands, brass lamps and fresh flowers",
+  [work.anniversaryFilm]:
+    "25th anniversary red and gold balloon ring with fairy lights",
+  [work.haldiBackdrop]:
+    "Haldi ceremony backdrop with yellow round panel, marigold and mogra strings and fairy lights",
+  [work.haldiFilm]:
+    "Haldi ceremony backdrop with yellow round panel, marigold and mogra strings and fairy lights",
+  [work.welcomeBoyFilm]:
+    "Welcome baby boy decoration with blue and white balloons and flower rangoli",
+  [work.welcomeGirlFilm]:
+    "Welcome baby girl decoration with flower rangoli, Marathi messages and pink balloons",
   "/photos-and-videos/new-whatsapp-image-2026-09-07-at-11-04-22-pm.jpeg":
     "Blue and pink hot-air-balloon birthday backdrop with cloud balloons, teddy bears, and a marquee number 5",
   "/photos-and-videos/whatsapp-image-2026-09-07-at-11-04-22-pm.jpeg":
@@ -145,6 +185,14 @@ export const mediaCaptions: Record<string, string> = {
 
 /** Films kept in the gallery lead, ahead of other films. */
 export const pinnedFilms = [
+  work.namkaranStageFilm,
+  work.welcomeGirlFilm,
+  work.haldiFilm,
+  work.anniversaryFilm,
+  work.redStageFilm,
+  work.welcomeBoyFilm,
+  work.vitthalRangoliFilm,
+  work.petalBalloonsFilm,
   work.babyShowerFilm,
   work.birthdayAnikaFilm,
   work.birthdayHomeBalloonsFilm,
@@ -155,6 +203,20 @@ export const pinnedFilms = [
 
 /** Real stills chosen for the public gallery — labels describe the photograph, not a review. */
 export const featuredStills = [
+  {
+    src: work.princessArch,
+    label: "Princess theme pastel balloon arch with neon Happy Birthday sign",
+  },
+  {
+    src: work.haldiBackdrop,
+    label:
+      "Haldi ceremony backdrop with yellow round panel, marigold and mogra strings and fairy lights",
+  },
+  {
+    src: work.redStage,
+    label:
+      "Traditional red stage with jasmine garlands, brass lamps and fresh flowers",
+  },
   { src: work.roka, label: "Engagement" },
   { src: work.lotusStage, label: "Mandap" },
   { src: work.floralMoon, label: "Naming ceremony" },

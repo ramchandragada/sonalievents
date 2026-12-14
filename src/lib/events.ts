@@ -76,11 +76,16 @@ export const events: EventItem[] = [
         a: "Theme décor, cake and dessert staging, kids’ games and an anchor when the room needs one, music, and food coordination. Typical gatherings are 30–120 guests.",
       },
     ],
-    relatedEvents: ["birthday-decoration", "celebration-parties", "naming-ceremony"],
+    relatedEvents: ["birthday-decoration", "celebration-parties", "naming-ceremony", "anniversary"],
     nandedAnchor: "birthday planner in Nanded City",
     sinhgadAnchor: "birthday planner on Sinhgad Road",
     footerAnchor: "Birthday planner in Nanded City",
     floor: [
+      {
+        src: work.princessArch,
+        alt: "Princess theme pastel balloon arch with neon Happy Birthday sign",
+        caption: "Princess theme pastel balloon arch with neon Happy Birthday sign",
+      },
       {
         src: work.birthdayAnika,
         alt: "Fairy theme pastel balloon ring for Anika's birthday",
@@ -128,7 +133,7 @@ export const events: EventItem[] = [
       "Birthday decoration in Nanded City, Pune, on Sinhgad Road: balloon arches, backdrops, cake tables, and themed setups. WhatsApp +91 89757 60707.",
     story:
       "Birthday decoration in Nanded City, Pune, is the build around the person being celebrated: balloon arches, a backdrop, a cake table, and a theme the room can actually hold. Sonali Events works in the township on Sinhgad Road — Sinhagad Road on many maps — not in Nanded district, Nanded Town, or PIN 431601. The same crew can stop at decoration, or carry the full birthday.",
-    image: work.birthdayAgesFiveAndTen,
+    image: work.princessArch,
     guests: "30–120",
     includes: [
       "Balloon arches",
@@ -143,7 +148,7 @@ export const events: EventItem[] = [
       {
         heading: "Arches, backdrops, and the cake table",
         paragraphs: [
-          "The decoration file is concrete. A balloon arch at the entrance or around the cake. A backdrop the photographs will use — foil name letters, a neon sign, a floral curtain with fairy lights, or a theme the child already loves. A cake table set where people can stand with a phone, not where a catalogue put a plinth. We have built these in Nanded City flats, on society lawns, and in rooms along Sinhgad Road, including a Cars theme at home, a neon Happy Birthday sign with balloon columns, gold name letters, and a purple floral fairy-light wall. The photographs on this page are from those days.",
+          "The decoration file is concrete. A balloon arch at the entrance or around the cake. A backdrop the photographs will use — foil name letters, a neon sign, a floral curtain with fairy lights, or a theme the child already loves. A cake table set where people can stand with a phone, not where a catalogue put a plinth. We have built these in Nanded City flats, on society lawns, and in rooms along Sinhgad Road, including a Cars theme at home, a neon Happy Birthday sign with balloon columns, gold name letters, and a purple floral fairy-light wall. The newest still on this page is a princess-theme pastel balloon arch with a neon Happy Birthday sign. The photographs on this page are from those days.",
         ],
       },
       {
@@ -189,11 +194,16 @@ export const events: EventItem[] = [
         a: "Pune. Nanded City is the township on Sinhgad Road, postal code 411068. It is not Nanded district, Nanded Town, or PIN 431601. Sonali Events decorates birthdays in the township and along this road.",
       },
     ],
-    relatedEvents: ["birthdays", "celebration-parties"],
+    relatedEvents: ["birthdays", "celebration-parties", "anniversary"],
     nandedAnchor: "birthday decoration in Nanded City",
     sinhgadAnchor: "birthday decoration on Sinhgad Road",
     footerAnchor: "Birthday decoration in Nanded City",
     floor: [
+      {
+        src: work.princessArch,
+        alt: "Princess theme pastel balloon arch with neon Happy Birthday sign",
+        caption: "Princess theme pastel balloon arch with neon Happy Birthday sign",
+      },
       {
         src: work.birthdayShourya,
         alt: "Gold and white balloon birthday setup with SHOURYA letters at XTO Pizza",
@@ -297,7 +307,7 @@ export const events: EventItem[] = [
       },
     ],
     relatedThemes: ["maharashtrian", "north-indian"],
-    relatedEvents: ["celebration-parties", "naming-ceremony"],
+    relatedEvents: ["welcome-baby", "naming-ceremony", "celebration-parties"],
     nandedAnchor: "baby shower decoration in Nanded City",
     sinhgadAnchor: "baby shower decoration on Sinhgad Road",
     footerAnchor: "Baby shower decoration on Sinhgad Road",
@@ -319,6 +329,101 @@ export const events: EventItem[] = [
     ],
   },
   {
+    slug: "welcome-baby",
+    name: "Welcome baby",
+    local: "Homecoming · at home",
+    summary:
+      "Welcome baby decoration at home in Nanded City, Pune — flower rangoli path, name letters, balloons, and a cradle corner. WhatsApp +91 89757 60707.",
+    story:
+      "A welcome baby in Nanded City, Pune, is the afternoon the child comes home from the hospital. Sonali Events dresses that threshold in the township on Sinhgad Road — Sinhagad Road on many maps — not in Nanded district, Nanded Town, or PIN 431601. The flower rangoli path, the name letters, the balloons, and a cradle corner are built for the flat you actually have.",
+    image: "/posters/welcome-baby-girl-flower-rangoli-home.jpg",
+    guests: "40–150",
+    includes: [
+      "Flower rangoli path",
+      "Name letters",
+      "Balloons",
+      "Cradle corner",
+      "Home after hospital",
+    ],
+    metaTitle:
+      "Welcome Baby Decoration at Home in Nanded City, Pune | Sonali Events",
+    h1: "Welcome baby (homecoming) decoration in Nanded City, Pune",
+    sections: [
+      {
+        heading: "The afternoon the baby comes home",
+        paragraphs: [
+          "This is not the baby shower, and it is not the namkaran. Those days have their own pages. A welcome baby is the homecoming: the family has left the hospital, the flat is about to hold a new person, and the passage from the door to the room needs a path guests can follow without being told. Most of these afternoons stay inside a Nanded City home. We ask which door the family will actually use, whether the lift can take the balloon frame, and what the society allows on a weekday afternoon.",
+          "Nanded City on this page is the Pune township, postal code 411068, on the Sinhgad Road corridor. Families who search for a welcome baby in Nanded often land on Nanded district in Marathwada. That is a different city. We decorate the homecoming here.",
+        ],
+      },
+      {
+        heading: "Rangoli path, name letters, balloons, cradle corner",
+        paragraphs: [
+          "The pieces are specific, and the films on this page are from days we held. A flower rangoli path along the floor — petals, not a sticker — so the way in is the decoration. Name letters the family can read from the door, in the colour they asked for. Balloons that frame that door or a corner, and still leave a way for elders to walk. A cradle corner, dressed and out of the traffic, for the photograph and for the child to actually rest. A boy’s afternoon on this road has used blue and white balloons with a flower rangoli. A girl’s afternoon has used a flower rangoli, Marathi messages, and pink balloons. A third film is the petal path with pink and white balloon pillars — the same path we also lay for a housewarming.",
+          "We do not print a name the family has not given us, and we do not invent a message. Tell us the letters, the language, and whether the cradle is already in the room. We build around that. Setup follows the hour you can give us before people arrive, and we load out inside the time the building wrote down.",
+        ],
+      },
+      {
+        heading: "Beside the shower and the naming",
+        paragraphs: [
+          "Some families book only the homecoming. Some already held a baby shower with us, or will hold the namkaran in the same flat a few days later. The crew does not reset. The shower is the ritual and the seat before the birth. The welcome is the threshold after the hospital. The naming ceremony is the cradle, the priest, and the name said aloud. Each can stand alone. When they share a month, they share a file, so you are not explaining the building rules three times.",
+          "Tell us the date the baby is expected home, the rooms, and whether a shower or a namkaran is also in the month. We reply in Marathi, Hindi, or English. The phone is +91 89757 60707, Monday to Sunday, 10:00 to 20:00.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is this Nanded City in Pune, or Nanded district?",
+        a: "Pune. Nanded City is the township on Sinhgad Road — also spelled Sinhagad Road — postal code 411068. It is not Nanded district, Nanded Town, or PIN 431601. Sonali Events decorates a welcome baby in township homes.",
+      },
+      {
+        q: "Is a welcome baby the same as a baby shower or a namkaran?",
+        a: "No. The welcome is the homecoming after the hospital: a rangoli path, letters, balloons, and a cradle corner. A baby shower is the dohale jevan or godh bharai before the birth. A namkaran is the naming ceremony. Each has its own page, and the same house can hold more than one of them.",
+      },
+      {
+        q: "Do you decorate the homecoming inside a Nanded City flat?",
+        a: "Yes. This day is usually at home. We set the rangoli path, the letters, the balloons, and the cradle corner to the passage and the room you have, including the society rules on that building.",
+      },
+      {
+        q: "What does the welcome baby decoration usually include?",
+        a: "A flower rangoli path, name letters, balloons, and a cradle corner. Tell us the spelling, the colours, and whether the cradle is already in the flat. We do not add a name you have not sent.",
+      },
+      {
+        q: "Can the same team hold the baby shower or the naming ceremony?",
+        a: "Yes. The baby shower page and the naming ceremony page are the other two days. When they fall in the same month, one crew keeps the building rules and the rooms, instead of a new decorator for each afternoon.",
+      },
+    ],
+    relatedEvents: ["baby-shower", "naming-ceremony"],
+    nandedAnchor: "welcome baby decoration in Nanded City",
+    sinhgadAnchor: "welcome baby decoration on Sinhgad Road",
+    footerAnchor: "Welcome baby decoration in Nanded City",
+    floor: [
+      {
+        src: work.welcomeBoyFilm,
+        alt: "Welcome baby boy decoration with blue and white balloons and flower rangoli",
+        caption:
+          "Welcome baby boy decoration with blue and white balloons and flower rangoli",
+        kind: "video",
+        poster: "/posters/welcome-baby-boy-blue-balloons-flower-rangoli.jpg",
+      },
+      {
+        src: work.welcomeGirlFilm,
+        alt: "Welcome baby girl decoration with flower rangoli, Marathi messages and pink balloons",
+        caption:
+          "Welcome baby girl decoration with flower rangoli, Marathi messages and pink balloons",
+        kind: "video",
+        poster: "/posters/welcome-baby-girl-flower-rangoli-home.jpg",
+      },
+      {
+        src: work.petalBalloonsFilm,
+        alt: "Flower petal rangoli path with pink and white balloon pillars at home",
+        caption: "Flower petal rangoli path with pink and white balloon pillars at home",
+        kind: "video",
+        poster: "/posters/home-flower-petal-rangoli-balloons.jpg",
+      },
+    ],
+  },
+  {
     slug: "naming-ceremony",
     name: "Naming ceremony",
     local: "Namkaran · Barsa",
@@ -333,7 +438,7 @@ export const events: EventItem[] = [
       "Naming Ceremony (Namkaran & Barsa) Planner in Nanded City, Pune | Sonali Events",
     h1: "Naming ceremony (namkaran & barsa) planner in Nanded City, Pune",
     detail: [
-      "Naming ceremonies in Nanded City are often at home: a palna in the hall, a ritual corner the priest can reach without crossing the cake, seating that puts grandparents first. Barsa and namkaran ask for quiet precision more than a stage.",
+      "Naming ceremonies in Nanded City are often at home: a palna in the hall, a ritual corner the priest can reach without crossing the cake, seating that puts grandparents first. Barsa and namkaran ask for quiet precision more than a stage. When the family does want that stage, the film on this page is one we held: baby Krishna cut-outs, a decorated cradle, and fresh flowers, with the ritual still in front of the decoration.",
       "South Indian families on this road ask for jasmine, silk, and a satvik meal. Maharashtrian houses ask for a custom the elders already know. We do not overwrite the ritual with a theme. The floral and the cradle sit around it.",
       "We also decorate annaprashan, the first rice-feeding ceremony.",
       "If the guest list needs a clubhouse or a Sinhgad Road hall, we keep the same layout logic — ritual first, meal second, photographs where the light actually is. WhatsApp the date and the custom. We reply in Marathi, Hindi, or English.",
@@ -353,11 +458,19 @@ export const events: EventItem[] = [
       },
     ],
     relatedThemes: ["maharashtrian", "south-indian"],
-    relatedEvents: ["housewarming", "thread-ceremony", "baby-shower"],
+    relatedEvents: ["welcome-baby", "housewarming", "thread-ceremony", "baby-shower"],
     nandedAnchor: "naming ceremony in Nanded City",
     sinhgadAnchor: "namkaran planner on Sinhgad Road",
     footerAnchor: "Naming ceremony in Nanded City",
     floor: [
+      {
+        src: work.namkaranStageFilm,
+        alt: "Namkaran (naming ceremony) stage with baby Krishna cut-outs, decorated cradle and fresh flowers",
+        caption:
+          "Namkaran (naming ceremony) stage with baby Krishna cut-outs, decorated cradle and fresh flowers",
+        kind: "video",
+        poster: "/posters/naming-ceremony-namkaran-krishna-cradle-stage.jpg",
+      },
       {
         src: work.annaprashan,
         alt: "Annaprashan (first meal) floral setup with Krishna backdrop",
@@ -387,7 +500,7 @@ export const events: EventItem[] = [
       "Engagement (Sakhar Puda) Planner on Sinhgad Road, Pune | Sonali Events",
     h1: "Engagement (sakhar puda) planner on Sinhgad Road, Pune",
     detail: [
-      "A sakhar puda in Nanded City often stays in the flat or on the society lawn: a floral pocket for the exchange, seating that puts both families in the photograph, and a meal the passage can actually hold. We measure the room before we promise a stage.",
+      "A sakhar puda in Nanded City often stays in the flat or on the society lawn: a floral pocket for the exchange, seating that puts both families in the photograph, and a meal the passage can actually hold. We measure the room before we promise a stage. When the evening needs a traditional set, that stage is a red wall with jasmine garlands, brass lamps, and fresh flowers — the photograph and film on this page.",
       "When the list leaves the society, the same team moves the night to a Sinhgad Road banquet. Ring ceremonies on this corridor now ask for wedding-level staging — walk-in, ring moment, host, and a dance floor with a clear peak — without a new set of vendors.",
       "Maharashtrian sakhar puda and North Indian ring or roka evenings use the same file. Tell us the date, the guest count, and whether it is home, lawn, or hall. We hold décor, food, invitations, music, and the host.",
     ],
@@ -406,10 +519,112 @@ export const events: EventItem[] = [
       },
     ],
     relatedThemes: ["maharashtrian", "north-indian"],
-    relatedEvents: ["marriages", "celebration-parties"],
+    relatedEvents: ["haldi", "marriages", "celebration-parties"],
     nandedAnchor: "sakhar puda in Nanded City",
     sinhgadAnchor: "engagement planner on Sinhgad Road",
     footerAnchor: "Engagement planner on Sinhgad Road",
+    floor: [
+      {
+        src: work.redStage,
+        alt: "Traditional red stage with jasmine garlands, brass lamps and fresh flowers",
+        caption:
+          "Traditional red stage with jasmine garlands, brass lamps and fresh flowers",
+      },
+      {
+        src: work.redStageFilm,
+        alt: "Traditional red stage with jasmine garlands, brass lamps and fresh flowers",
+        caption:
+          "Traditional red stage with jasmine garlands, brass lamps and fresh flowers",
+        kind: "video",
+        poster: "/posters/traditional-red-stage-jasmine-garlands-brass-lamps.jpg",
+      },
+    ],
+  },
+  {
+    slug: "haldi",
+    name: "Haldi",
+    local: "Haldi ceremony",
+    summary:
+      "Haldi ceremony decoration in Nanded City and on Sinhgad Road, Pune, at home, on a terrace or society lawn, or in a hall. WhatsApp +91 89757 60707.",
+    story:
+      "A haldi on Sinhgad Road, Pune, stays close to the family. Sonali Events builds the yellow backdrop in a Nanded City home, on a building terrace or society lawn, or in a hall — the township on this road, postal code 411068, not Nanded district, Nanded Town, or PIN 431601. Marigold, mogra, fairy lights, and banana leaf accents sit around the ritual. They do not replace it.",
+    image: work.haldiBackdrop,
+    guests: "40–150",
+    includes: [
+      "Yellow backdrop",
+      "Marigold and mogra",
+      "Fairy lights",
+      "Banana leaf accents",
+      "Home, terrace, lawn, or hall",
+    ],
+    metaTitle: "Haldi Ceremony Decoration on Sinhgad Road, Pune | Sonali Events",
+    h1: "Haldi ceremony decoration in Nanded City and Sinhgad Road, Pune",
+    sections: [
+      {
+        heading: "Home, terrace, society lawn, or hall",
+        paragraphs: [
+          "The room follows the list and the building, not a catalogue. A flat can hold a haldi when both families will fit the living room and the terrace the society will actually open. A building terrace or a society lawn is the next floor: more people, a written curfew, a power point, and a manager who wants one name. A hall on Sinhgad Road — Sinhagad Road on many maps — is the honest room when the home and the lawn will not take the day. The same crew builds all three. You do not collect a new decorator because cousins confirmed late.",
+          "We ask the hour the paste begins, where elders will sit, and which door must stay clear. Decoration is dressed before that hour and struck inside the time the building or the hall wrote down.",
+        ],
+      },
+      {
+        heading: "Yellow panel, marigold, mogra, and banana leaf",
+        paragraphs: [
+          "The backdrop families on this road ask for is a yellow ground — often a round panel — with marigold and mogra strings, and fairy lights the photographs can use. Banana leaf accents sit at the side or along the base, the way a Maharashtrian or a South Indian house already knows them. The photograph and the film on this page are a haldi backdrop we held: a yellow round panel, marigold and mogra strings, and fairy lights. We measure the wall or the stand before we promise the panel will fit the ceiling and the fan.",
+          "Tell us the custom. We do not lay one fusion look over a ritual the elders have already decided. Colours can be yellow through and through, or yellow with the white of mogra and the green of the leaf. The sign, if you want one, uses the words you send.",
+        ],
+      },
+      {
+        heading: "With the engagement and the wedding week",
+        paragraphs: [
+          "A haldi is often one afternoon inside a longer file: after a sakhar puda, before the ceremony and the reception. It can also be booked on its own, when the wedding week is being held by the family and this day is the one they want dressed. Either way the house is the same. The engagement page is the sakhar puda or ring ceremony. The wedding planner guide for Sinhgad Road is the week — hall slot, mehendi, ceremony, reception — that this afternoon usually sits inside. The marriages page is the short list for that week.",
+          "Send the date, the building or the hall, and whether the haldi is alone or part of the wedding. We reply in Marathi, Hindi, or English. The phone is +91 89757 60707.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is this Nanded City in Pune, or Nanded district?",
+        a: "Pune. Nanded City is the township on Sinhgad Road — also spelled Sinhagad Road — postal code 411068. It is not Nanded district, Nanded Town, or PIN 431601. Sonali Events decorates haldi ceremonies in the township and along this road.",
+      },
+      {
+        q: "Can a haldi be at home, on a terrace, or in a hall?",
+        a: "Yes. We build it in a Nanded City home, on a building terrace or society lawn, or in a hall on Sinhgad Road. The same crew moves if the list outgrows the flat. Tell us which floor the building will actually give you.",
+      },
+      {
+        q: "What does the haldi decoration usually include?",
+        a: "A yellow backdrop, marigold and mogra strings, fairy lights, and banana leaf accents. The panel is sized to the wall, the terrace, or the hall. We do not replace the ritual with a theme.",
+      },
+      {
+        q: "Is the haldi part of the wedding, or a separate booking?",
+        a: "Either. It can sit in the wedding file with the engagement and the reception, or it can be decoration for a single afternoon. The wedding planner guide on Sinhgad Road is the longer week. The engagement page is the sakhar puda when that evening stands on its own.",
+      },
+      {
+        q: "Do you follow Maharashtrian and North Indian haldi customs?",
+        a: "Yes. Tell us the custom on the first message — what the elders need in the room, and what they do not want moved. We dress around that sequence. A South Indian house that wants banana leaf and jasmine says so in the same note.",
+      },
+    ],
+    relatedThemes: ["maharashtrian", "north-indian"],
+    relatedEvents: ["engagements", "marriages"],
+    nandedAnchor: "haldi decoration in Nanded City",
+    sinhgadAnchor: "haldi ceremony decoration on Sinhgad Road",
+    footerAnchor: "Haldi ceremony decoration on Sinhgad Road",
+    floor: [
+      {
+        src: work.haldiBackdrop,
+        alt: "Haldi ceremony backdrop with yellow round panel, marigold and mogra strings and fairy lights",
+        caption:
+          "Haldi ceremony backdrop with yellow round panel, marigold and mogra strings and fairy lights",
+      },
+      {
+        src: work.haldiFilm,
+        alt: "Haldi ceremony backdrop with yellow round panel, marigold and mogra strings and fairy lights",
+        caption:
+          "Haldi ceremony backdrop with yellow round panel, marigold and mogra strings and fairy lights",
+        kind: "video",
+        poster: "/posters/haldi-ceremony-yellow-marigold-backdrop.jpg",
+      },
+    ],
   },
   {
     slug: "marriages",
@@ -451,7 +666,7 @@ export const events: EventItem[] = [
       },
     ],
     relatedThemes: ["maharashtrian", "north-indian", "south-indian"],
-    relatedEvents: ["engagements", "thread-ceremony"],
+    relatedEvents: ["engagements", "haldi", "thread-ceremony"],
     nandedAnchor: "wedding functions in Nanded City",
     sinhgadAnchor: "wedding planner on Sinhgad Road",
     footerAnchor: "Wedding planner on Sinhgad Road",
@@ -471,7 +686,7 @@ export const events: EventItem[] = [
       "Housewarming (Gruha Pravesh) Planner in Nanded City, Pune | Sonali Events",
     h1: "Housewarming (gruha pravesh) planner in Nanded City, Pune",
     detail: [
-      "Most gruha pravesh days we hold are in new Nanded City flats: a dressed threshold, a puja corner the priest can reach without crossing the meal, and seating that puts elders first. This is a home taking a first breath — not a banquet dropped into a living room.",
+      "Most gruha pravesh days we hold are in new Nanded City flats: a dressed threshold, a puja corner the priest can reach without crossing the meal, and seating that puts elders first. This is a home taking a first breath — not a banquet dropped into a living room. The films on this page are from days we held: a marigold toran along the corridor with a Vitthal-Rukmini flower rangoli, and a flower-petal path with pink and white balloon pillars.",
       "When the guest list will not fit the passage, we use the society lawn or move the meal to a Sinhgad Road hall and keep the same ritual map. You do not start again with a new decorator because cousins confirmed late.",
       "Maharashtrian and South Indian houses ask for different objects and a different meal. We do not overwrite the puja with a theme. Tell us the date, the custom, and the rooms you have. We hold décor, food, and the sequence.",
     ],
@@ -490,11 +705,26 @@ export const events: EventItem[] = [
       },
     ],
     relatedThemes: ["maharashtrian", "south-indian"],
-    relatedEvents: ["naming-ceremony", "thread-ceremony"],
+    relatedEvents: ["welcome-baby", "naming-ceremony", "thread-ceremony"],
     nandedAnchor: "housewarming in Nanded City",
     sinhgadAnchor: "gruha pravesh on Sinhgad Road",
     footerAnchor: "Housewarming in Nanded City",
     floor: [
+      {
+        src: work.vitthalRangoliFilm,
+        alt: "Gruha pravesh decoration with marigold toran corridor and Vitthal-Rukmini flower rangoli",
+        caption:
+          "Gruha pravesh decoration with marigold toran corridor and Vitthal-Rukmini flower rangoli",
+        kind: "video",
+        poster: "/posters/housewarming-gruha-pravesh-vitthal-flower-rangoli.jpg",
+      },
+      {
+        src: work.petalBalloonsFilm,
+        alt: "Flower petal rangoli path with pink and white balloon pillars at home",
+        caption: "Flower petal rangoli path with pink and white balloon pillars at home",
+        kind: "video",
+        poster: "/posters/home-flower-petal-rangoli-balloons.jpg",
+      },
       {
         src: work.gruhaPraveshFilm,
         alt: "Gruha pravesh flower rangoli welcome path",
@@ -582,6 +812,92 @@ export const events: EventItem[] = [
     footerAnchor: "Office party on Sinhgad Road",
   },
   {
+    slug: "anniversary",
+    name: "Anniversary",
+    local: "Silver jubilee · 50th · surprise",
+    summary:
+      "Anniversary decoration in Nanded City, Sinhgad Road, Pune — silver jubilee, 50th, surprise at home, hall, or restaurant. WhatsApp +91 89757 60707.",
+    story:
+      "An anniversary in Nanded City, Pune, is a party with a number of years behind it. Sonali Events plans and decorates that evening in the township on Sinhgad Road — Sinhagad Road on many maps — not in Nanded district, Nanded Town, or PIN 431601. A silver jubilee, a 50th, or a surprise at home uses the same crew as a society hall or a restaurant along this road.",
+    image: "/posters/anniversary-25th-red-gold-balloon-ring.jpg",
+    guests: "40–150",
+    includes: [
+      "Balloon ring",
+      "Stage",
+      "Cake table",
+      "Anchor, via vendors",
+      "Music, via vendors",
+    ],
+    metaTitle:
+      "Anniversary Decoration in Nanded City, Sinhgad Road, Pune | Sonali Events",
+    h1: "Anniversary decoration and party planning in Nanded City, Pune",
+    sections: [
+      {
+        heading: "Silver jubilee, a 50th, and a surprise",
+        paragraphs: [
+          "The years change the build, not the house. A silver jubilee — the 25th — often wants a ring people can read the number on, and a cake table the photograph will use. A 50th is the same file with a quieter brief when elders are the room, or a larger one when the children have invited their own list. A surprise has to be dressed in the time the family can actually clear the flat, which is often the same day, after someone has taken the person being celebrated out of the house. We ask which of the three it is before we promise a dawn install.",
+          "The film on this page is a 25th anniversary we held: a red and gold balloon ring with fairy lights. That is one evening, not a package. Tell us the year you are marking and the one object the photograph has to include.",
+        ],
+      },
+      {
+        heading: "At home, in the society hall, or at a restaurant",
+        paragraphs: [
+          "A surprise and many 25th evenings stay in a Nanded City flat: a ring, a cake table, and enough floor left to walk. When the list leaves the passage, the society hall is the next room — a written curfew, a power point, and a manager who wants one name for load-in and load-out. A restaurant along Sinhgad Road is the third floor, usually for a 50th or a silver jubilee that wants a meal the house is not cooking. We dress the corner the restaurant will give us, and we work to the hour their service starts. We do not publish a restaurant we have not stood in. If you already have the booking, send the name and the slot.",
+          "Nanded City here is the Pune township, postal code 411068. It is not Nanded district. If the invite already says Sinhagad Road, it is the same stretch.",
+        ],
+      },
+      {
+        heading: "Balloon ring, stage, and the cake table",
+        paragraphs: [
+          "The decoration is concrete. A balloon ring — red and gold on the film here, or the colours you name. A stage when the room has a wall that can take it and a reason to stand on it: a short speech, a photograph, the number of years. A cake table set where people can stand with a phone, not where a catalogue put a plinth. In a flat the ring has to clear the fan and the door. In a society hall it can be larger, and it still has to come down before the curfew. In a restaurant it has to leave the service path clear.",
+          "Decoration can be the whole brief, or it can sit inside the party: invitations, the meal, and the hour the evening actually peaks. Both are the same team. We still need the date, the floor, and the hour guests arrive.",
+        ],
+      },
+      {
+        heading: "Anchor and music, through vendors",
+        paragraphs: [
+          "When the evening needs a voice or a playlist, the anchor and the music come through vendors we already work with. They sit in the same brief as the ring and the cake table. You are not opening a second search the week of the party, and you are not passing notes to a stranger during a speech. A surprise in a flat often does not need an anchor. A society hall or a restaurant with a mixed age of guests often does. Say which you want. We do not add a mic to fill a list.",
+          "Tell us the date, the year you are marking, and whether it is home, society hall, or restaurant. We reply in Marathi, Hindi, or English. The phone is +91 89757 60707, Monday to Sunday, 10:00 to 20:00.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is this Nanded City in Pune, or Nanded district?",
+        a: "Pune. Nanded City is the township on Sinhgad Road — also spelled Sinhagad Road — postal code 411068. It is not Nanded district, Nanded Town, or PIN 431601. Sonali Events decorates anniversaries in the township and along this road.",
+      },
+      {
+        q: "Do you decorate a silver jubilee and a 50th?",
+        a: "Yes. A silver jubilee is the 25th. A 50th uses the same file — balloon ring, stage if the room needs one, and a cake table — scaled to the people who will actually be there. The film on this page is a 25th.",
+      },
+      {
+        q: "Can a surprise anniversary stay at home?",
+        a: "Yes. Many surprises we are asked for are in a Nanded City flat, dressed in the hours the family can clear the room. Tell us when the person will be out, and what the society allows that afternoon.",
+      },
+      {
+        q: "Do you also use a society hall or a restaurant?",
+        a: "Yes. When the list leaves the flat, we use the society hall. A restaurant along Sinhgad Road is the room when you want their meal and our decoration. Send the booking if you already have it. We dress the slot they give us.",
+      },
+      {
+        q: "Who provides the anchor and the music?",
+        a: "Through vendors we already work with, in the same brief as the decoration. A small surprise at home often needs neither. A hall or a restaurant usually does. We do not print a rate for them on this page.",
+      },
+    ],
+    relatedEvents: ["celebration-parties", "birthdays"],
+    nandedAnchor: "anniversary decoration in Nanded City",
+    sinhgadAnchor: "anniversary decoration on Sinhgad Road",
+    footerAnchor: "Anniversary decoration in Nanded City",
+    floor: [
+      {
+        src: work.anniversaryFilm,
+        alt: "25th anniversary red and gold balloon ring with fairy lights",
+        caption: "25th anniversary red and gold balloon ring with fairy lights",
+        kind: "video",
+        poster: "/posters/anniversary-25th-red-gold-balloon-ring.jpg",
+      },
+    ],
+  },
+  {
     slug: "celebration-parties",
     name: "Celebration parties",
     local: "Anniversary, baby shower, success",
@@ -614,7 +930,7 @@ export const events: EventItem[] = [
       },
     ],
     relatedThemes: ["maharashtrian", "north-indian"],
-    relatedEvents: ["baby-shower", "birthdays", "engagements", "housewarming"],
+    relatedEvents: ["anniversary", "baby-shower", "birthdays", "engagements", "housewarming"],
     nandedAnchor: "celebration party in Nanded City",
     sinhgadAnchor: "party planner on Sinhgad Road",
     footerAnchor: "Party planner in Nanded City",

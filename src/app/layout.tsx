@@ -40,6 +40,9 @@ export const metadata: Metadata = {
     "event management Sinhgad Road Pune",
     "event management Sinhagad Road",
     "party planner Nanded City Pune",
+    "anniversary decoration Nanded City Pune",
+    "haldi decoration Sinhgad Road Pune",
+    "welcome baby decoration Nanded City",
     "Sonali Events",
   ],
   openGraph: {

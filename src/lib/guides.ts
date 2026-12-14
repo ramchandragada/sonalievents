@@ -1,3 +1,4 @@
+import type { FloorShot } from "./events";
 import type { FaqItem } from "./seo";
 import { work } from "./work-picks";
 
@@ -21,6 +22,7 @@ export type GuidePage = {
   related: { href: string; label: string }[];
   faqs: FaqItem[];
   sections: GuideSection[];
+  floor?: FloorShot[];
 };
 
 export const guides: GuidePage[] = [
@@ -213,6 +215,7 @@ export const guides: GuidePage[] = [
     related: [
       { href: "/events/marriages", label: "Wedding planner" },
       { href: "/events/engagements", label: "Engagement (sakhar puda)" },
+      { href: "/events/haldi", label: "Haldi ceremony" },
       { href: "/locations/sinhgad-road-pune", label: "Sinhgad Road, Pune" },
       { href: "/themes/maharashtrian", label: "Maharashtrian theme" },
       { href: "/themes/north-indian", label: "North Indian theme" },
@@ -255,8 +258,8 @@ export const guides: GuidePage[] = [
       {
         heading: "From sakhar puda to reception",
         paragraphs: [
-          "The week has a spine. Sakhar puda or a ring ceremony often comes first — sometimes months earlier, sometimes the week of the wedding. It may sit in a Nanded City flat or on a lawn when the list is the two families, or in a Sinhgad Road banquet when it has already become a wedding-scale night. The [[/events/engagements|engagement and sakhar puda planner]] is that evening. Stage, floral, the ring moment, a host, and a peak, so the night is not a blur of vendors.",
-          "Then the wedding week itself. A haldi or a puja close to the family. Mehendi, with a floor people can sit on for hours. Sangeet, if the families want a dance night with a start and a close. Ceremony, paced for the priest and the elders. Reception, which is the hall most guests will remember. Not every house holds every function. A Maharashtrian lagna may not want a sangeet. A North Indian week often does. We sequence what you named, and we do not add a function to fill a brochure.",
+          "The week has a spine. Sakhar puda or a ring ceremony often comes first — sometimes months earlier, sometimes the week of the wedding. It may sit in a Nanded City flat or on a lawn when the list is the two families, or in a Sinhgad Road banquet when it has already become a wedding-scale night. The [[/events/engagements|engagement and sakhar puda planner]] is that evening. Stage, floral, the ring moment, a host, and a peak, so the night is not a blur of vendors. The red stage on this page — jasmine garlands, brass lamps, and fresh flowers — is that kind of engagement and sakhar puda set.",
+          "Then the wedding week itself. A [[/events/haldi|haldi ceremony]] or a puja close to the family. Mehendi, with a floor people can sit on for hours. Sangeet, if the families want a dance night with a start and a close. Ceremony, paced for the priest and the elders. Reception, which is the hall most guests will remember. Not every house holds every function. A Maharashtrian lagna may not want a sangeet. A North Indian week often does. We sequence what you named, and we do not add a function to fill a brochure.",
           "The point of one file from sakhar puda to reception is that décor, food, music, and the host do not reset every morning. Colours can change. The crew does not. The family greets people. We hold the run of show: who enters, when the meal opens, when the mic is allowed, when the hall must be clear.",
         ],
       },
@@ -292,8 +295,24 @@ export const guides: GuidePage[] = [
         paragraphs: [
           "WhatsApp +91 89757 60707, or the plan form. Someone from the house replies in Marathi, Hindi, or English. Send the dates, including sakhar puda if it is still ahead, the functions you want, roughly who is invited, and whether you already have a hall on Sinhgad Road or a home in Nanded City. If a custom is Maharashtrian, North Indian, South Indian, or a mix, say that in the same message.",
           "We come back with slot questions, a theme direction, and an itemised estimate once the rooms are clear. You lock the brief. A wedding team takes the file. You greet guests. We run the floor.",
-          "The [[/events/marriages|wedding page]] is the short list of what sits in the plan. The [[/events/engagements|engagement page]] is the sakhar puda or ring ceremony when that evening stands alone. The [[/locations/nanded-city-pune|Nanded City page]] is the township end of the same road. If you only know the month and the two families, that is enough to begin.",
+          "The [[/events/marriages|wedding page]] is the short list of what sits in the plan. The [[/events/engagements|engagement page]] is the sakhar puda or ring ceremony when that evening stands alone. The [[/events/haldi|haldi page]] is the yellow afternoon when you want that day written out on its own. The [[/locations/nanded-city-pune|Nanded City page]] is the township end of the same road. If you only know the month and the two families, that is enough to begin.",
         ],
+      },
+    ],
+    floor: [
+      {
+        src: work.redStage,
+        alt: "Traditional red stage with jasmine garlands, brass lamps and fresh flowers",
+        caption:
+          "Traditional red stage with jasmine garlands, brass lamps and fresh flowers",
+      },
+      {
+        src: work.redStageFilm,
+        alt: "Traditional red stage with jasmine garlands, brass lamps and fresh flowers",
+        caption:
+          "Traditional red stage with jasmine garlands, brass lamps and fresh flowers",
+        kind: "video",
+        poster: "/posters/traditional-red-stage-jasmine-garlands-brass-lamps.jpg",
       },
     ],
   },

@@ -25,6 +25,11 @@ function withPoster(item: WorkItem): WorkItem {
   return { ...item, poster: item.poster ?? posterFor(item.src, item.kind) };
 }
 
+function storedMtime(src: string) {
+  const found = (bundled as WorkItem[]).find((item) => item.src === src);
+  return typeof found?.mtime === "number" ? found.mtime : undefined;
+}
+
 function slugifyFilename(name: string) {
   const ext = extname(name).toLowerCase();
   const base = ext ? name.slice(0, -ext.length) : name;
@@ -88,24 +93,40 @@ export function syncWorkMedia() {
       }
       if (shouldCopy) copyFileSync(from, to);
       const kind = IMAGE_EXT.has(ext) ? "photo" : "video";
+      const src = `/photos-and-videos/${slug}`;
       const current = seen.get(slug);
-      if (!current || fromStat.mtimeMs > current.mtime) {
+      const mtime = storedMtime(src) ?? fromStat.mtimeMs;
+      if (!current || mtime > current.mtime) {
         seen.set(slug, {
-          src: `/photos-and-videos/${slug}`,
+          src,
           kind,
           label: kind === "photo" ? "Photograph" : "Film",
-          mtime: fromStat.mtimeMs,
-          poster: posterFor(`/photos-and-videos/${slug}`, kind),
+          mtime,
+          poster: posterFor(src, kind),
         });
       }
     }
   }
 
   const items = [...seen.values()].sort((a, b) => b.mtime - a.mtime);
-  writeFileSync(
-    join(cwd, "src", "lib", "work-manifest.json"),
-    `${JSON.stringify(items, null, 2)}\n`,
-  );
+  const previous = bundled as WorkItem[];
+  const unchanged =
+    previous.length === items.length &&
+    items.every((item, index) => {
+      const before = previous[index];
+      return (
+        before?.src === item.src &&
+        before.kind === item.kind &&
+        Math.abs(before.mtime - item.mtime) < 1 &&
+        (before.poster ?? undefined) === item.poster
+      );
+    });
+  if (!unchanged) {
+    writeFileSync(
+      join(cwd, "src", "lib", "work-manifest.json"),
+      `${JSON.stringify(items, null, 2)}\n`,
+    );
+  }
   return items;
 }
 
@@ -160,11 +181,18 @@ export function getGallerySets() {
       poster: found?.poster,
     };
   });
-  const pinned = new Set<string>(pinnedFilms);
+  const pinnedOrder = new Map<string, number>(
+    pinnedFilms.map((src, index) => [src, index]),
+  );
   const films = all.filter((item) => item.kind === "video");
   const featuredFilms = [
-    ...films.filter((item) => pinned.has(item.src)),
-    ...films.filter((item) => !pinned.has(item.src)),
+    ...films
+      .filter((item) => pinnedOrder.has(item.src))
+      .sort(
+        (a, b) =>
+          (pinnedOrder.get(a.src) ?? 0) - (pinnedOrder.get(b.src) ?? 0),
+      ),
+    ...films.filter((item) => !pinnedOrder.has(item.src)),
   ].slice(0, 6);
   const featured = [...featuredPhotos, ...featuredFilms];
   const featuredSrc = new Set(featured.map((item) => item.src));
