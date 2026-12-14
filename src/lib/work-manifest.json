@@ -1,5 +1,79 @@
 [
   {
+    "src": "/photos-and-videos/naming-ceremony-namkaran-krishna-cradle-stage.mp4",
+    "kind": "video",
+    "label": "Film",
+    "mtime": 1797271680000,
+    "poster": "/posters/naming-ceremony-namkaran-krishna-cradle-stage.jpg"
+  },
+  {
+    "src": "/photos-and-videos/welcome-baby-girl-flower-rangoli-home.mp4",
+    "kind": "video",
+    "label": "Film",
+    "mtime": 1797271620000,
+    "poster": "/posters/welcome-baby-girl-flower-rangoli-home.jpg"
+  },
+  {
+    "src": "/photos-and-videos/haldi-ceremony-yellow-marigold-backdrop.mp4",
+    "kind": "video",
+    "label": "Film",
+    "mtime": 1797271560000,
+    "poster": "/posters/haldi-ceremony-yellow-marigold-backdrop.jpg"
+  },
+  {
+    "src": "/photos-and-videos/anniversary-25th-red-gold-balloon-ring.mp4",
+    "kind": "video",
+    "label": "Film",
+    "mtime": 1797271500000,
+    "poster": "/posters/anniversary-25th-red-gold-balloon-ring.jpg"
+  },
+  {
+    "src": "/photos-and-videos/traditional-red-stage-jasmine-garlands-brass-lamps.mp4",
+    "kind": "video",
+    "label": "Film",
+    "mtime": 1797271440000,
+    "poster": "/posters/traditional-red-stage-jasmine-garlands-brass-lamps.jpg"
+  },
+  {
+    "src": "/photos-and-videos/welcome-baby-boy-blue-balloons-flower-rangoli.mp4",
+    "kind": "video",
+    "label": "Film",
+    "mtime": 1797271380000,
+    "poster": "/posters/welcome-baby-boy-blue-balloons-flower-rangoli.jpg"
+  },
+  {
+    "src": "/photos-and-videos/housewarming-gruha-pravesh-vitthal-flower-rangoli.mp4",
+    "kind": "video",
+    "label": "Film",
+    "mtime": 1797271320000,
+    "poster": "/posters/housewarming-gruha-pravesh-vitthal-flower-rangoli.jpg"
+  },
+  {
+    "src": "/photos-and-videos/home-flower-petal-rangoli-balloons.mp4",
+    "kind": "video",
+    "label": "Film",
+    "mtime": 1797271260000,
+    "poster": "/posters/home-flower-petal-rangoli-balloons.jpg"
+  },
+  {
+    "src": "/photos-and-videos/birthday-princess-pastel-balloon-arch.jpg",
+    "kind": "photo",
+    "label": "Photograph",
+    "mtime": 1797271230000
+  },
+  {
+    "src": "/photos-and-videos/traditional-red-stage-jasmine-garlands-brass-lamps.jpg",
+    "kind": "photo",
+    "label": "Photograph",
+    "mtime": 1797271220000
+  },
+  {
+    "src": "/photos-and-videos/haldi-ceremony-yellow-marigold-backdrop.jpg",
+    "kind": "photo",
+    "label": "Photograph",
+    "mtime": 1797271210000
+  },
+  {
     "src": "/photos-and-videos/annaprashan-first-meal-floral-setup.mp4",
     "kind": "video",
     "label": "Film",
@@ -62,7 +136,8 @@
     "src": "/photos-and-videos/baby-shower-decoration.mp4",
     "kind": "video",
     "label": "Film",
-    "mtime": 1790770474438.3176
+    "mtime": 1790770474438.3176,
+    "poster": "/posters/baby-shower-decoration.jpg"
   },
   {
     "src": "/photos-and-videos/birthday-shlok-xto-pizza.jpeg",

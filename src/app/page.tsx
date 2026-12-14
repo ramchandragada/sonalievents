@@ -163,7 +163,7 @@ export default function Home() {
               >
                 <MediaFrame
                   src={item.image}
-                  alt={`${item.title} — ${item.place}`}
+                  alt={item.alt}
                   className="absolute inset-0 h-full w-full"
                   sizes="(max-width: 768px) 50vw, 50vw"
                 />

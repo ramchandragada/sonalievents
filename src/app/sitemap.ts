@@ -13,10 +13,27 @@ export const revalidate = false;
 /** Fixed at build time so the sitemap stays a static file. */
 const lastModified = "2026-11-10";
 
+/** Pages that gained real floor media, or new event URLs, on 14 Dec 2026. */
+const mediaLastModified = "2026-12-14";
+const mediaTouched = new Set([
+  "",
+  "/gallery",
+  "/events",
+  "/events/birthdays",
+  "/events/birthday-decoration",
+  "/events/naming-ceremony",
+  "/events/engagements",
+  "/events/housewarming",
+  "/events/anniversary",
+  "/events/haldi",
+  "/events/welcome-baby",
+  "/guides/wedding-planner-sinhgad-road",
+]);
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return publicPaths().map((path) => ({
     url: publicUrl(path),
-    lastModified,
+    lastModified: mediaTouched.has(path) ? mediaLastModified : lastModified,
     changeFrequency: path === "" ? "weekly" : "monthly",
     priority:
       path === ""
